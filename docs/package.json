@@ -16,16 +16,16 @@
     "@react-three/postprocessing": "^3.0.4",
     "@types/react-syntax-highlighter": "^15.5.13",
     "@vercel/analytics": "^1.5.0",
-    "better-auth": "^1.4.5",
+    "better-auth": "^1.7.30",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.24",
     "lucide-react": "^0.544.0",
     "motion": "^12.23.24",
-    "next": "^15.5.10",
+    "next": "16.4.5",
     "postprocessing": "^6.37.8",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "react-syntax-highlighter": "^15.6.6",
+    "react-syntax-highlighter": "^16.1.2",
     "tailwind-merge": "^3.3.1",
     "three": "^0.180.0",
     "three-globe": "^2.45.0"
@@ -37,8 +37,20 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.5.10",
+    "eslint-config-next": "16.4.5",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "overrides": {
+    "tar": "8.0.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "@humanfs/node@<0.16.8": "0.16.8",
+      "zod@<4.6.6": "4.6.7"
+    }
   }
 }
