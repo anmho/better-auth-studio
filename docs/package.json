@@ -16,7 +16,7 @@
     "@react-three/postprocessing": "^3.0.4",
     "@types/react-syntax-highlighter": "^15.5.13",
     "@vercel/analytics": "^1.5.0",
-    "better-auth": "^1.4.5",
+    "better-auth": "^1.7.30",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.24",
     "lucide-react": "^0.544.0",
@@ -46,5 +46,11 @@
   },
   "overrides": {
     "tar": "8.0.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "@humanfs/node@<0.16.8": "0.16.8",
+      "zod@<4.6.6": "4.6.7"
+    }
   }
 }
